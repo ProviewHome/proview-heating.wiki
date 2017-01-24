@@ -1,4 +1,5 @@
-Welcome to the proview-heating wiki!
+# Welcome to the proview-heating wiki!
+
 This is for anyone who wants to learn more about Proview along with the Raspberry Pi (RPI) and the Arduino in a project that controls a house electric radiators / heaters, as well as practical tips on how to proceed to get everything to work, among others:
 
 * GPIO management via Proview to RPi and Arduino
